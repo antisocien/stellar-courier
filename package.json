@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@stellar/freighter-api": "^6.0.2",
+    "@stellar/stellar-sdk": "^13.0.0"
+  },
+  "description": "Canvas delivery game with score settlement as real Stellar testnet transactions",
+  "license": "MIT",
+  "name": "stellar-courier",
+  "private": true,
+  "scripts": {
+    "demo:tx": "node scripts/testnet-demo.mjs",
+    "start": "node serve.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "test": "node scripts/test-leaderboard.mjs && node scripts/test-settle.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
